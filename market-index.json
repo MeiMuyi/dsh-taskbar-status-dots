@@ -61,7 +61,7 @@
           "source": {
             "type": "git",
             "url": "https://github.com/MeiMuyi/dsh-taskbar-status-dots",
-            "commit": "946687d6a7c3638952cacf252e9f325917d3ee3c"
+            "commit": "71006410191fdb7793bbc1361c9d88529d0c1774"
           },
           "engines": {
             "dsh": ">=0.2.2-rc.3"
