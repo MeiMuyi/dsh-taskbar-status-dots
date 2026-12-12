@@ -1,0 +1,3 @@
+- insert:
+    - id: taskbar-status-dots
+      name: 'dsh-taskbar-status-dots'

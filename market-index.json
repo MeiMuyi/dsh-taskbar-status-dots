@@ -1,0 +1,73 @@
+{
+  "format": 1,
+  "title": {
+    "en": "MeiMuyi's DSH plugins",
+    "zh": "MeiMuyi 的 DSH 插件"
+  },
+  "description": {
+    "en": "DeepSeek Harness plugins maintained by MeiMuyi.",
+    "zh": "由 MeiMuyi 维护的 DeepSeek Harness 插件。"
+  },
+  "metadata": {
+    "categories": {
+      "system": {
+        "title": { "en": "System", "zh": "系统" }
+      }
+    },
+    "labels": {
+      "status": {
+        "title": { "en": "Status", "zh": "状态" }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-taskbar-status-dots",
+      "title": {
+        "en": "Taskbar status dots",
+        "zh": "任务栏状态圆点"
+      },
+      "description": {
+        "en": "Four dots on the Windows taskbar left end while Harness runs: blue for working sessions, green for a session that just finished, amber while a session waits on you, red for a failed turn.",
+        "zh": "Harness 运行时在 Windows 任务栏左端显示四圆点：蓝=有会话运行，绿=有会话刚结束，黄=有会话等你确认，红=最近一轮出错。"
+      },
+      "icon": "icon.svg",
+      "author": "MeiMuyi",
+      "homepage": "https://github.com/MeiMuyi/dsh-taskbar-status-dots",
+      "repository": {
+        "url": "https://github.com/MeiMuyi/dsh-taskbar-status-dots"
+      },
+      "metadata": {
+        "category": "system",
+        "keywords": ["taskbar", "status", "windows", "indicator"],
+        "labels": ["status"]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796954398,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/MeiMuyi/dsh-taskbar-status-dots",
+            "commit": "ad56d5728efd11e2eb75f2d33c85fb59e92e811f"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.3"
+          }
+        },
+        {
+          "version": "1.1.0",
+          "publishTimestamp": 1797064349,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/MeiMuyi/dsh-taskbar-status-dots",
+            "commit": "946687d6a7c3638952cacf252e9f325917d3ee3c"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.3"
+          }
+        }
+      ]
+    }
+  ]
+}

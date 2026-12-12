@@ -1,0 +1,43 @@
+{
+  "name": "dsh-taskbar-status-dots",
+  "version": "1.1.0",
+  "description": "Keep a four-dot status capsule on the Windows taskbar while DeepSeek Harness runs: blue for working sessions, green for a session that just finished, amber for waiting on you, red for a failed turn.",
+  "license": "MIT",
+  "author": "Muyi_Mei",
+  "type": "module",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "taskbar",
+    "status",
+    "windows"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MeiMuyi/dsh-taskbar-status-dots.git"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "docs",
+    "assets",
+    "bin/TaskbarDots.exe",
+    "helper/Program.cs",
+    "build.ps1",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

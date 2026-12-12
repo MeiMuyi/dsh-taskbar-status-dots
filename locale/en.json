@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Taskbar status dots",
+    "description": "Keeps a small four-dot capsule on the left end of the Windows taskbar while Harness is running. Blue means at least one live session, including subagents, is working; green means a session finished a turn in the last 20 seconds and lights as blue goes out; amber means a session is blocked on you (a tool approval or an ask_user_question card); red means a session's latest turn ended in an error and is held for 30 minutes. It appears with Harness and exits with it, covers only taskbar space, stays click-through, and has no interaction. Docked to the primary taskbar, following the system light/dark theme.",
+    "detail": "docs/DETAIL.md"
+  }
+}
