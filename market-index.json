@@ -44,18 +44,6 @@
       },
       "versions": [
         {
-          "version": "1.0.0",
-          "publishTimestamp": 1796954398,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/MeiMuyi/dsh-taskbar-status-dots",
-            "commit": "ad56d5728efd11e2eb75f2d33c85fb59e92e811f"
-          },
-          "engines": {
-            "dsh": ">=0.2.2-rc.3"
-          }
-        },
-        {
           "version": "1.1.0",
           "publishTimestamp": 1797064349,
           "source": {
