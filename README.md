@@ -6,7 +6,7 @@ of the Windows taskbar while Harness is running — a glanceable status light fo
 everything the Harness is doing, without switching windows. Every element can
 be switched on or off from the plugin's page.
 
-![Four status dots and a VPN label on the left end of the Windows taskbar](assets/taskbar.png)
+![Four status dots and a VPN label on the left end of the Windows taskbar](assets/taskbar-vpn.png)
 
 - **Blue** — at least one live session (subagents included) is working.
 - **Green** — a session finished a turn in the last 20 seconds; it lights as
