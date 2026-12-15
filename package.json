@@ -1,16 +1,20 @@
 {
   "name": "dsh-taskbar-status-dots",
-  "version": "1.1.0",
-  "description": "Keep a four-dot status capsule on the Windows taskbar while DeepSeek Harness runs: blue for working sessions, green for a session that just finished, amber for waiting on you, red for a failed turn.",
+  "version": "1.3.0",
+  "description": "Keep a four-dot status capsule and an iOS-style VPN label on the Windows taskbar while DeepSeek Harness runs: blue for working sessions, green for a session that just finished, amber for waiting on you, red for a failed turn, and a VPN label that turns from gray to bright for active VPNs or loopback system proxies. Choose which of these elements appear on the plugin's page.",
   "license": "MIT",
   "author": "Muyi_Mei",
   "type": "module",
+  "dependencies": {
+    "@deepseek-ai/schemastery": "~3.20.0"
+  },
   "keywords": [
     "deepseek-harness",
     "dsh",
     "dsh-plugin",
     "taskbar",
     "status",
+    "vpn",
     "windows"
   ],
   "repository": {
@@ -19,11 +23,13 @@
   },
   "exports": {
     ".": "./index.js",
+    "./client": "./client.js",
     "./locale/*.json": "./locale/*.json",
     "./icon": "./icon.svg"
   },
   "files": [
     "index.js",
+    "client.js",
     "cordis.patch.yml",
     "locale/*.json",
     "icon.svg",
@@ -38,6 +44,14 @@
   "dsh": {
     "bundle": {
       "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-plugin-manager"
+      ]
     }
   }
 }

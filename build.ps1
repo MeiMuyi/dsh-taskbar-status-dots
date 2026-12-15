@@ -16,7 +16,8 @@ $references = @(
     (Join-Path $wpfDir 'PresentationFramework.dll'),
     (Join-Path $wpfDir 'PresentationCore.dll'),
     (Join-Path $wpfDir 'WindowsBase.dll'),
-    (Join-Path $frameworkDir 'System.Xaml.dll')
+    (Join-Path $frameworkDir 'System.Xaml.dll'),
+    (Join-Path $frameworkDir 'System.dll')
 ) | Where-Object { Test-Path $_ } | ForEach-Object { "/r:$_" }
 
 $output = Join-Path $root 'bin\TaskbarDots.exe'

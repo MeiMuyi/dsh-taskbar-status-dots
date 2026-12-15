@@ -2,7 +2,7 @@
   <rect x="16" y="16" width="608" height="268" rx="20" fill="#0e0e13" stroke="#2a2a33" stroke-width="1.5"/>
   <path d="M16 222 H624 V264 a20 20 0 0 1 -20 20 H36 a20 20 0 0 1 -20 -20 Z" fill="#1c1c23"/>
   <path d="M16 222 H624" stroke="#2f2f39" stroke-width="1.5"/>
-  <rect x="36" y="236" width="122" height="37" rx="18.5" fill="#16161b" fill-opacity="0.92" stroke="#3c3c48" stroke-width="1"/>
+  <rect x="36" y="236" width="166" height="37" rx="18.5" fill="#16161b" fill-opacity="0.92" stroke="#3c3c48" stroke-width="1"/>
   <circle cx="58" cy="254.5" r="19" fill="#0a84ff" fill-opacity="0.14"/>
   <circle cx="84" cy="254.5" r="19" fill="#30d158" fill-opacity="0.12"/>
   <circle cx="110" cy="254.5" r="19" fill="#ff9f0a" fill-opacity="0.12"/>
@@ -11,6 +11,7 @@
   <circle cx="84" cy="254.5" r="7.5" fill="#30d158"/>
   <circle cx="110" cy="254.5" r="7.5" fill="#ff9f0a"/>
   <circle cx="136" cy="254.5" r="7.5" fill="#ff453a"/>
+  <text x="170" y="258.5" text-anchor="middle" font-family="-apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="600" fill="#ffffff">VPN</text>
   <g fill="#3a3a45">
     <rect x="420" y="242" width="26" height="26" rx="8"/>
     <rect x="458" y="242" width="26" height="26" rx="8"/>

@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Taskbar status dots",
-    "description": "Keeps a small four-dot capsule on the left end of the Windows taskbar while Harness is running. Blue means at least one live session, including subagents, is working; green means a session finished a turn in the last 20 seconds and lights as blue goes out; amber means a session is blocked on you (a tool approval or an ask_user_question card); red means a session's latest turn ended in an error and is held for 30 minutes. It appears with Harness and exits with it, covers only taskbar space, stays click-through, and has no interaction. Docked to the primary taskbar, following the system light/dark theme.",
+    "description": "Keeps a small four-dot capsule with an iOS-style VPN label on the left end of the Windows taskbar while Harness is running. Blue means at least one live session, including subagents, is working; green means a session finished a turn in the last 20 seconds and lights as blue goes out; amber means a session is blocked on you (a tool approval or an ask_user_question card); red means a session's latest turn ended in an error and is held for 30 minutes. The VPN label is on by default: it is gray when no VPN is detected and turns bright (white in dark themes, black in light themes) when Windows has an active VPN/RAS connection, a VPN-like network adapter, or a loopback system proxy such as FlClash. On the plugin page, Display elements lets you choose which dots and whether the VPN label are shown. It appears with Harness and exits with it, covers only taskbar space, stays click-through, and has no interaction. Docked to the primary taskbar, following the system light/dark theme.",
     "detail": "docs/DETAIL.md"
   }
 }
